@@ -27,3 +27,17 @@ public:
         return -1;
     }
 };
+
+class Solution {
+public:
+    int missingNumber(vector<int>& nums) {
+        int start = 0;
+        int end = (int)nums.size();
+        int res = ((start+end)*(end+1))/2;
+        for(int i: nums){
+            res -= i;
+        }
+
+        return res;
+    }
+};
